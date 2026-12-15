@@ -18,3 +18,13 @@ patch:
   "engine/filters/+":
     - "tx_filter" #综合过滤
     - "stroke_filter" #笔画过滤
+
+  "switches/+":
+    - name: traditionalization
+      states: [简体, 繁体]
+      abbrev: [简, 繁]
+  "engine/filters/@before 0": simplifier@traditionalize
+  traditionalize:
+    option_name: traditionalization
+    opencc_config: s2t.json
+    tips: none
