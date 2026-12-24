@@ -2,3 +2,7 @@ __include: ./../public/info/default:/
 name: 经典中文26键
 version: 1.0.0
 url: https://github.com/Beyond-Input-Method/themes/default
+
+keyboard_layouts:
+  "26": [".default"]
+  handwriting: [handwriting]
