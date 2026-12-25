@@ -582,11 +582,11 @@ preset_keyboards:
       - {width: *lg_edge_w }
       - {click: eisu_toggle_符_symbols_land, width: *lg_line4_func_left1_w, name: symbol, preview: false }
       - {click: eisu_toggle_123_number_land, has_menu: text_halfperiod, width: *lg_line4_func_left2_w, name: number, preview: false }
-      - {click: space, width: *lg_line4_space_2left_left_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *lg_line4_space_2left_left_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {width: *lg_line234_blank_w}
-      - {click: space, width: *lg_line4_space_2right_right_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *lg_line4_space_2right_right_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {click: eisu_toggle_ABC_english_land_schema_easy_en, has_menu: text_halfcomma, width: *lg_line4_func_right2_w, name: english, preview: false }
-      - {click: return, width: *lg_line4_func_right1_w, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+      - {click: return, width: *lg_line4_func_right1_w, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
       - {width: *lg_edge_w }
   default_md_sm:
     name: default_md_sm
@@ -658,11 +658,11 @@ preset_keyboards:
       - {width: *md_edge_w }
       - {click: eisu_toggle_符_symbols_md_sm, width: *md_line4_func_left1_w, name: symbol, preview: false }
       - {click: eisu_toggle_123_number_md_sm, has_menu: text_halfperiod, width: *md_line4_func_left2_w, name: number, preview: false }
-      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {width: *md_line234_blank_w}
-      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {click: eisu_toggle_ABC_english_md_sm_schema_easy_en, has_menu: text_halfcomma, width: *md_line4_func_right2_w, name: english, preview: false }
-      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
       - {width: *md_edge_w }
   default_md_lg:
     name: default_md_lg
@@ -730,11 +730,11 @@ preset_keyboards:
       - {width: *md_edge_w }
       - {click: eisu_toggle_符_symbols_md_lg, width: *md_line4_func_left1_w, name: symbol, preview: false }
       - {click: eisu_toggle_123_number_md_lg, has_menu: text_halfperiod, width: *md_line4_func_left2_w, name: number, preview: false }
-      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {width: *md_line234_blank_w}
-      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {click: eisu_toggle_ABC_english_md_lg_schema_easy_en, has_menu: text_halfcomma, width: *md_line4_func_right2_w, name: english, preview: false }
-      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
       - {width: *md_edge_w }
   default_md_md:
     name: default_md_md
@@ -802,11 +802,11 @@ preset_keyboards:
       - {width: *md_edge_w }
       - {click: eisu_toggle_符_symbols_md_md, width: *md_line4_func_left1_w, name: symbol, preview: false }
       - {click: eisu_toggle_123_number_md_md, has_menu: text_halfperiod, width: *md_line4_func_left2_w, name: number, preview: false }
-      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2left_left_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {width: *md_line234_blank_w}
-      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *md_line4_space_2right_right_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {click: eisu_toggle_ABC_english_md_md_schema_easy_en, has_menu: text_halfcomma, width: *md_line4_func_right2_w, name: english, preview: false }
-      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+      - {click: return, width: *md_line4_func_right1_w, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
       - {width: *md_edge_w }
   default_lg_sm:
     name: default_lg_sm
@@ -874,11 +874,11 @@ preset_keyboards:
       - {width: *lg_edge_w }
       - {click: eisu_toggle_符_symbols_lg_sm, width: *lg_line4_func_left1_w, name: symbol, preview: false }
       - {click: eisu_toggle_123_number_lg_sm, has_menu: text_halfperiod, width: *lg_line4_func_left2_w, name: number, preview: false }
-      - {click: space, width: *lg_line4_space_2left_left_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *lg_line4_space_2left_left_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {width: *lg_line234_blank_w}
-      - {click: space, width: *lg_line4_space_2right_right_w, name: space, swipe_up: select_second, preview: false }
+      - {click: space, width: *lg_line4_space_2right_right_w, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - {click: eisu_toggle_ABC_english_lg_sm_schema_easy_en, has_menu: text_halfcomma, width: *lg_line4_func_right2_w, name: english, preview: false }
-      - {click: return, width: *lg_line4_func_right1_w, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+      - {click: return, width: *lg_line4_func_right1_w, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
       - {width: *lg_edge_w }
 
   #sm_md
