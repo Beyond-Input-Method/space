@@ -1,0 +1,29 @@
+pipeline:
+  sourceSceneMappings:
+    keyboard.panel.emoji: panel_emoji
+    keyboard.panel.translate: panel_translate
+    keyboard.panel.correct: panel_correct
+    keyboard.panel.rewrite: panel_rewrite
+  pipelines:
+    - pipelineId: panel_emoji
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: text_to_emoji, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_translate
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: translation, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_correct
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: correction, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_rewrite
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: rewrite_style, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+user:
+  enabledProcessors: [text_to_emoji, translation, correction, rewrite_style]

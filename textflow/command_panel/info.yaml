@@ -1,0 +1,6 @@
+name: "指令面板"
+description: "按需处理键盘选区或光标前文本，支持转 Emoji、翻译、纠错和润色"
+version: "1.0.0"
+author: "bim"
+supported_sources:
+  - "keyboard"
