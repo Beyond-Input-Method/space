@@ -19,8 +19,6 @@ preset_candidates:
     specified_name:
       candidate_tools:
         more_button_width: 64
-      candidate_menu:
-        spacing: 28
   default_land:
     candidate_view_height: 44 #候选区高度
     text_height: 0 #编码区高度
