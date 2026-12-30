@@ -17,12 +17,8 @@ preset_candidates:
     hilited_corner_radius: 6 #高亮圆角半径
     view_height: 28 #候选区高度
     specified_name:
-      candidate_text_collection_view:
-        candidate_view_height: 44 #候选区高度
       candidate_tools:
         more_button_width: 64
-      candidate_menu:
-        spacing: 28
   default_land:
     candidate_view_height: 44 #候选区高度
     text_height: 0 #编码区高度
