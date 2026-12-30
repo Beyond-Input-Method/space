@@ -77,14 +77,14 @@ preset_keyboards:
       name: number
       preview: false
     # - {width: 0.5}
-    - { click: space, width: 38, name: space, swipe_up: select_second, preview: false }
+    - { click: space, width: 38, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
     - __include: ./../public/preset_keyboards/bottom_func_keys:/bottom_english_key
       width: 11
       name: english
       preview: false
     #      - {click: eisu_toggle_ABC_english_schema_easy_en, has_menu: text_halfcomma, width: 11, name: english, preview: false}
     # - {click: mode_switch_cn_or_en, has_menu: text_halfcomma, width: 11, name: mode_switch_cn_or_en, preview: false}
-    - { click: return, width: 24, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+    - { click: return, width: 24, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
     width: 10
   default_sm_md:
     vertical_gap: 4
@@ -131,11 +131,11 @@ preset_keyboards:
       name: number
       preview: false
     # - {width: 0.5}
-    - { click: space, width: 38, name: space, swipe_up: select_second, preview: false }
+    - { click: space, width: 38, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
     - __include: ./../public/preset_keyboards/bottom_func_keys:/bottom_english_key_sm_md_schema
       width: 11
       name: english
       preview: false
     #      - {click: eisu_toggle_ABC_english_schema_easy_en, has_menu: text_halfcomma, width: 11, name: english, preview: false}
     # - {click: mode_switch_cn_or_en, has_menu: text_halfcomma, width: 11, name: mode_switch_cn_or_en, preview: false}
-    - { click: return, width: 24, name: return, swipe_up: select_third, composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
+    - { click: return, width: 24, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next], rect_preview: true, preview: false }
