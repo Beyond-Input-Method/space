@@ -4,3 +4,6 @@ __include: ./../public/info/default:/
 name: 标准中文26键
 version: 1.0.0
 
+keyboard_layouts:
+  "26": [".default"]
+  handwriting: [handwriting]
