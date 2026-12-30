@@ -101,6 +101,12 @@
   - 每套服务通常包含 `info.yaml`（界面信息）与 `speech.yaml`（provider 与凭据配置）。
   - `space.yaml` 里的 `speech` / `speech_dir` 字段决定默认使用哪套服务。
 
+- **textflow/command_panel/**
+  - 键盘指令面板在 `config.yaml` 中配置八条单步云端路由。转 Emoji、翻译、纠错各一条，润色与去除口水词共用 `panel_rewrite`。
+  - 补标点、提炼摘要、提取待办和提取关键词依次使用 `panel_punctuation`、`panel_summary`、`panel_todos`、`panel_keywords`。这四条路由无需额外参数。
+  - 新增路由时同步更新 `sourceSceneMappings`、`pipelines`、`enabledProcessors` 和 TextFlow 的场景绑定。网关引用 `textflow/gateways.yaml` 中的 `deepseek_main`，配置文件中不存放凭据。
+  - 在本仓库根目录运行 `BIMKIT_TEST_SPACE_DIR="$PWD" "$BIMKIT_BUILD/tests/test_textflow_panel" --gtest_filter=TextflowPanel.ExecutesAllBindingsAndConsumesEachReservationOnce` 可用真实配置离线验证八条路由。`BIMKIT_BUILD` 指向已构建该测试目标的 BIMKit 构建目录。
+
 - **patches/**
   - 补丁配置，用来对现有方案做「局部修改 / 增强」。
   - 比如：调整候选条高度、修改某个按键功能等。

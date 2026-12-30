@@ -1,0 +1,6 @@
+name: "指令面板"
+description: "按需处理键盘文本，支持转 Emoji、翻译、纠错、润色、去除口水词、补标点、提炼摘要、提取待办和提取关键词"
+version: "1.1.0"
+author: "bim"
+supported_sources:
+  - "keyboard"

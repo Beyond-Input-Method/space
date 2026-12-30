@@ -568,6 +568,10 @@ preset_keys:
   # 支持系统：鸿蒙
   function_common_open_vip: { type: command, icon: "vip_rectangle.svg", label: "vip", send: function, command: common.open_vip, option: "", support: ['harmonyos'] }
 
+  # 文本指令
+  # 支持系统：鸿蒙
+  function_text_commands: { type: command, icon: "text_commands.svg", label: "指令", send: function, command: text.commands, option: "", support: ['harmonyos'] }
+
   #语音识别
   # 支持系统：鸿蒙
   function_common_speech_recognition: { type: command, icon: "mic_circle.svg", label: "语音识别", send: function, command: speech.start, option: "" }

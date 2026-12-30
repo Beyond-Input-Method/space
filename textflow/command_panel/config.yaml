@@ -1,0 +1,53 @@
+pipeline:
+  sourceSceneMappings:
+    keyboard.panel.emoji: panel_emoji
+    keyboard.panel.translate: panel_translate
+    keyboard.panel.correct: panel_correct
+    keyboard.panel.rewrite: panel_rewrite
+    keyboard.panel.punctuation: panel_punctuation
+    keyboard.panel.summary: panel_summary
+    keyboard.panel.todos: panel_todos
+    keyboard.panel.keywords: panel_keywords
+  pipelines:
+    - pipelineId: panel_emoji
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: text_to_emoji, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_translate
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: translation, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_correct
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: correction, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_rewrite
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: rewrite_style, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_punctuation
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: punctuation, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_summary
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: summary, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_todos
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: todo_extraction, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+    - pipelineId: panel_keywords
+      mode: balanced
+      totalTimeoutMs: 12000
+      steps:
+        - { name: keyword_extraction, order: 1, gatewayId: deepseek_main, enabled: true, timeoutMs: 10000, retryCount: 0 }
+user:
+  enabledProcessors: [text_to_emoji, translation, correction, rewrite_style, punctuation, summary, todo_extraction, keyword_extraction]
