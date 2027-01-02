@@ -16,6 +16,9 @@ preset_candidates:
     corner_radius: 6 #圆角半径
     hilited_corner_radius: 6 #高亮圆角半径
     view_height: 28 #候选区高度
+    specified_name:
+      candidate_menu:
+        spacing: 28
   default_land:
     candidate_view_height: 44 #候选区高度
     text_height: 0 #编码区高度
