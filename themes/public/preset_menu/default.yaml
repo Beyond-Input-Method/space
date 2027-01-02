@@ -6,7 +6,6 @@ preset_menu:
   default_menu:
     menu: { events: [
      function_common_open_vip,    # vip
-     function_text_commands,         # 文本指令
      function_common_speech_recognition, #
      eisu_toggle_emoji,           # 显示emoji表情选择器
      eisu_toggle_clip_board,      # 打开剪切板
@@ -44,6 +43,7 @@ preset_menu:
   # 完整功能菜单 - preset_keys L107-L628 中注释含「鸿蒙」支持的键（仅 iOS 已排除）
   all_menu:
     menu: { events: [
+     function_preedit_edit,         # 编辑编码
      function_text_commands,         # 文本指令
      function_common_speech_recognition,            # 语音识别
      function_keyboard_switch_cn_en,                # 中英键盘切换（动态显示目标态）

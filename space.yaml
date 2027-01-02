@@ -21,7 +21,6 @@ haptic: system
 haptic_dir: haptics/
 global_keyboard_menu: [
   function_common_open_vip,
-  function_text_commands,         # 文本指令
   function_common_speech_recognition, #
   eisu_toggle_emoji,           # 显示emoji表情选择器
   eisu_toggle_clip_board,      # 打开剪切板

@@ -568,8 +568,9 @@ preset_keys:
   # 支持系统：鸿蒙
   function_common_open_vip: { type: command, icon: "vip_rectangle.svg", label: "vip", send: function, command: common.open_vip, option: "", support: ['harmonyos'] }
 
-  # 文本指令
+  # 编辑编码和文本指令
   # 支持系统：鸿蒙
+  function_preedit_edit: { type: command, icon: "doc_plaintext_and_pencil.svg", label: "编辑编码", send: function, command: preedit.edit, option: "", support: ['harmonyos'] }
   function_text_commands: { type: command, icon: "text_commands.svg", label: "指令", send: function, command: text.commands, option: "", support: ['harmonyos'] }
 
   #语音识别
