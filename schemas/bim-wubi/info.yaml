@@ -22,3 +22,10 @@ use_theme:
     "wubi86_jidian_pinyin_14": "bim-wubi/themes/t14_wubi"
     "wubi_pinyin_14": "bim-wubi/themes/t14_wubi"
     "wubi86_14": "bim-wubi/themes/t14_wubi"
+
+tag:
+  custom:
+    wubi86: "26"
+    wubi86_jidian: "26"
+    wubi86_jidian_pinyin: "26"
+    wubi_pinyin: "26"

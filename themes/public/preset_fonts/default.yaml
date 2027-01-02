@@ -40,8 +40,6 @@ preset_fonts:
         candidate_text_size: 24 #候选区高度
       candidate_composition_text_list:
         candidate_text_size: 24 #候选区高度
-      candidate_text_collection_view:
-        candidate_text_size: 20 #候选区高度
       backspace:
         key_text_size: 16 #键字号
       number:

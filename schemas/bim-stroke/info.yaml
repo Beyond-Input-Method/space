@@ -14,3 +14,7 @@ use_theme:
   custom:
     # 自定义主题的名称，路径同上。
     "bim-stroke": "bim-stroke/themes/stroke"
+
+tag:
+  custom:
+    bim-stroke: stroke

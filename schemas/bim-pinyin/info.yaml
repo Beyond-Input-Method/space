@@ -36,3 +36,12 @@ use_theme:
     "double_pinyin_sogou": "themes/microsoft"
     "double_pinyin_ziguang_14": "themes/t14"
     "double_pinyin_ziguang_18": "themes/t18"
+
+# 按方案 ID 指定输入方式。14/18 键、含特殊编码键的双拼沿用 use_theme。
+tag:
+  custom:
+    rime_ice_26: "26"
+    bim_t9: "9"
+    double_pinyin: "26"
+    double_pinyin_abc: "26"
+    double_pinyin_flypy: "26"

@@ -1,0 +1,8 @@
+name: 马里奥
+author: 筋斗云
+version: 1.0.0
+support_platforms:
+  - ios
+createTime: 2026-09-02
+updateTime: 2026-09-02
+description: 马里奥音效（iOS CAF）

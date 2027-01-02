@@ -83,8 +83,8 @@ preset_keyboards:
       - { click: eisu_toggle_符_symbols, width: 15, name: symbol, preview: false }
       - { click: eisu_toggle_123_number, width: 12, name: number, preview: false }
       - { click: "，", swipe_up: "!", long_click: [ ",", "?", "!", "@", text_halfellipsis_default ], functional: true }
-      - { click: space, width: 26, name: space, swipe_up: select_second, preview: false }
+      - { click: space, width: 26, name: space, swipe_up: [ { when: composing, send: select_second } ], preview: false }
       - { click: "。", swipe_up: "?", long_click: [ "。", "?", "!", "@", text_halfellipsis_default ], functional: true }
       - { click: eisu_toggle_ABC_english_schema_easy_en, width: 12, name: english, preview: false }
-      - { click: return, width: 15, name: return, swipe_up: select_third, composing: confirm, long_click: [ function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next ], rect_preview: true, preview: false }
+      - { click: return, width: 15, name: return, swipe_up: [ { when: composing, send: select_third } ], composing: confirm, long_click: [ function_keyboard_clearAll, function_keyboard_clearLeft, function_keyboard_clearRight,  function_keyboard_undo, function_keyboard_redo, next ], rect_preview: true, preview: false }
     width: 10
